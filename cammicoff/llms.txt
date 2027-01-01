@@ -8,8 +8,24 @@
 - Developer: swizzy
 - Google Play: https://play.google.com/store/apps/details?id=com.swizzy.cammicoff
 - Website: https://swizzy-apps.github.io/cammicoff/
-- Website in Russian: https://swizzy-apps.github.io/cammicoff/ru/
 - Privacy policy: https://swizzy-apps.github.io/cammicoff/privacy/
+
+## This page in other languages
+
+- [Русский](https://swizzy-apps.github.io/cammicoff/ru/)
+- [Español](https://swizzy-apps.github.io/cammicoff/es/)
+- [Português](https://swizzy-apps.github.io/cammicoff/pt/)
+- [Deutsch](https://swizzy-apps.github.io/cammicoff/de/)
+- [Français](https://swizzy-apps.github.io/cammicoff/fr/)
+- [Italiano](https://swizzy-apps.github.io/cammicoff/it/)
+- [Türkçe](https://swizzy-apps.github.io/cammicoff/tr/)
+- [العربية](https://swizzy-apps.github.io/cammicoff/ar/)
+- [Indonesia](https://swizzy-apps.github.io/cammicoff/id/)
+- [हिन्दी](https://swizzy-apps.github.io/cammicoff/hi/)
+- [Polski](https://swizzy-apps.github.io/cammicoff/pl/)
+- [Українська](https://swizzy-apps.github.io/cammicoff/uk/)
+- [Tiếng Việt](https://swizzy-apps.github.io/cammicoff/vi/)
+- [日本語](https://swizzy-apps.github.io/cammicoff/ja/)
 
 ## What it does
 
