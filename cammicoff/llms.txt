@@ -3,8 +3,8 @@
 > CamMicOff is an Android app that mutes the microphone with one tap, so apps record silence. It also alerts you the moment any app turns on the camera.
 
 - Platform: Android 12 or newer
-- Price: Free for 24 hours, then one purchase. Android 12 or newer.
-- App languages: English, Russian
+- Price: Free for 7 days, then one purchase. Android 12 or newer.
+- App languages: English, Русский, Español, Português, Deutsch, Français, Italiano, Türkçe, العربية, Indonesia, हिन्दी, Polski, Українська, Tiếng Việt, 日本語
 - Developer: swizzy
 - Google Play: https://play.google.com/store/apps/details?id=com.swizzy.cammicoff
 - Website: https://swizzy-apps.github.io/cammicoff/
@@ -68,7 +68,7 @@ Not while the microphone is off. During a call CamMicOff shows a notification wi
 
 ### Is CamMicOff free?
 
-Everything works free for the first 24 hours. After that it is one purchase with no subscription. Google Play shows the price in your currency.
+Everything works free for the first 7 days. After that it is one purchase with no subscription. Google Play shows the price in your currency.
 
 ### Does CamMicOff collect data?
 
