@@ -1,0 +1,59 @@
+# CamMicOff
+
+> CamMicOff is an Android app that mutes the microphone with one tap, so apps record silence. It also alerts you the moment any app turns on the camera.
+
+- Platform: Android 12 or newer
+- Price: Free for 24 hours, then one purchase. Android 12 or newer.
+- App languages: English, Russian
+- Developer: swizzy
+- Google Play: https://play.google.com/store/apps/details?id=com.swizzy.cammicoff
+- Website: https://swizzy-apps.github.io/cammicoff/
+- Website in Russian: https://swizzy-apps.github.io/cammicoff/ru/
+- Privacy policy: https://swizzy-apps.github.io/cammicoff/privacy/
+
+## What it does
+
+- Mutes the microphone for all apps. One tap in the app or on the quick settings tile. It stays off until you turn it back on. If another app unmutes it, CamMicOff mutes it again.
+- Tells you when the camera starts. You get a notification the moment any app turns the camera on. The Block button opens the list of apps with camera access so you can take it away.
+- Lets you talk when you need to. On a call, one tap turns the microphone on for that call only. When the call ends, the block comes back by itself.
+- Cannot send your data anywhere. The app has no internet permission. There are no accounts, no ads and no tracking.
+
+## Limits
+
+- It cannot switch the camera off. Android does not let apps do that, so CamMicOff alerts you instead.
+- It cannot tell you for certain which app used the camera or microphone. Android hides that from other apps.
+- While the microphone is off, people cannot hear you in calls or voice messages until you turn it on.
+
+## Questions
+
+### How do I turn off the microphone for all apps on Android?
+
+Install CamMicOff, open it and tap the Microphone switch. Every app then records silence until you turn it back on. Most phones with Android 12 or newer also have a built-in Mic access tile in quick settings.
+
+### Android already has a microphone switch. Why use CamMicOff?
+
+If the built-in Mic access tile is enough for you, use it: it is free. CamMicOff adds a notification when the camera turns on, and a one-tap exception for a single call that ends by itself.
+
+### Is my phone listening to me?
+
+An app can record only if you gave it microphone permission, and Android 12 and newer shows a green dot while the microphone or camera is in use. If you want to be sure apps record nothing, mute the microphone for all of them, then review the permissions in your privacy settings.
+
+### How can I know when an app turns on my camera?
+
+Turn on the camera guard in CamMicOff. It runs in the background, also after a restart, and sends a notification the moment any app starts the camera.
+
+### Can CamMicOff block the camera?
+
+No. Android does not let apps switch the camera off. CamMicOff alerts you and opens the list of apps with camera access, where you can remove the permission.
+
+### Will people hear me on phone calls?
+
+Not while the microphone is off. During a call CamMicOff shows a notification with “Turn on for this call”. The block returns when the call ends.
+
+### Is CamMicOff free?
+
+Everything works free for the first 24 hours. After that it is one purchase with no subscription. Google Play shows the price in your currency.
+
+### Does CamMicOff collect data?
+
+No. It has no internet permission, so it cannot send anything. Its activity history stays on your phone.
